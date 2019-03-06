@@ -1,10 +1,10 @@
 - there should be a `main.py` file
   - will import all of the subtasks
   - will collect their answers and save them to a file named 'wyniki.txt'
-- subtasks should be named `zad{{taks_number}}_{{subtask_number}}.py`
+- subtasks should be named `zad{{task_number}}_{{subtask_number}}.py`
   - will load data themselves so that they can be run separately
   - will store their answer as a string in a variable called `answer`
-    - will have a `{{taks_number}}.{{subtask_number}})` prefix
+    - will have a `{{task_number}}.{{subtask_number}})` prefix
   - will print their answer
 - all python files
   - will use snake_case
