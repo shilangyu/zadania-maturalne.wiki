@@ -1,5 +1,5 @@
 - there should be one and only file named `zad{{task_number}}.xlsx`
-  - will have a spreadsheet named `data` 
+  - will have a spreadsheet named `dane` 
     - will contain the raw imported data
   - will have a separate spreadsheet for each subtasks named `{{task_number}}.{{subtask_number}}`
     - answer will be clearly visible and highlighted (#a9ce8e)
