@@ -1,0 +1,11 @@
+- there should be a `main.cpp` file
+  - will include all of the subtasks
+  - will collect their answers and save them to a file named 'wyniki.txt'
+- subtasks should be named `zad{{task_number}}_{{subtask_number}}.cpp`
+  - will return the answer by function `zad{{task_number}}_{{subtast_number}}`
+    - will have a `{{task_number}}.{{subtask_number}}.` prefix
+  - will print their answer
+- all c++ files
+  - will use camelCase
+  - will have comments explaining bits of code
+  - will use simple syntax
