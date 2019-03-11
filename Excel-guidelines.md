@@ -2,4 +2,4 @@
   - will have a spreadsheet named `data` 
     - will contain the raw imported data
   - will have a separate spreadsheet for each subtasks named `{{task_number}}.{{subtask_number}}`
-    - answer will be clearly visible
+    - answer will be clearly visible and highlighted (#a9ce8e)
