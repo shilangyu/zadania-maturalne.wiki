@@ -1,9 +1,9 @@
 - there should be a `main.cpp` file
   - will include all of the subtasks
   - will collect their answers and save them to a file named 'wyniki.txt'
-- subtasks should be named `zad{{task_number}}_{{subtask_number}}.cpp`
-  - will return the answer by function `zad{{task_number}}_{{subtast_number}}`
-    - will have a `{{task_number}}.{{subtask_number}}.` prefix
+- subtasks should be named `zad{{task_number}}_{{subtask_number or subtask_letter}}.cpp`, subtasks should be letters or numbers depending of what's in the exercise
+  - will return the answer by function `zad{{task_number}}_{{subtast_number or subtask_letter}}`
+    - will have a `{{task_number}}.{{subtask_number}}.` prefix or {{task_number} {subtask_letter})} in case of subtask being letter. 
   - will print their answer
 - all c++ files
   - will use camelCase
