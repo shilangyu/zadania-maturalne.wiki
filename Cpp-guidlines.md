@@ -3,7 +3,7 @@
   - will collect their answers and save them to a file named 'wyniki.txt'
 - subtasks should be named `zad{{task_number}}_{{subtask_number or subtask_letter}}.cpp`
   - will return the answer by function `zad{{task_number}}_{{subtast_number or subtask_letter}}`
-    - will have a `{{task_number}}.{{subtask_number}}.` prefix or `{{task_number} {subtask_letter}})` in case of subtask being letter. 
+    - will have a `{{task_number}}.{{subtask_number}}.` prefix or `{{task_number} {subtask_letter}})` in case of subtask being a letter
   - will print their answer
 - all c++ files
   - will use camelCase
