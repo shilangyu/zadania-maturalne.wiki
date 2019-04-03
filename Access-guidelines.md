@@ -1,0 +1,4 @@
+- there should be one and only file named `zad{{task_number}}.accdb`
+  - will have all the data imported
+  - will have a separate table for each subtasks named `{{task_number}}_{{subtask_number}}`
+    - can have helper tables named `{{task_number}}_{{subtask_number}}a|b|c...`
